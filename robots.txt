@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-stakes-au2021202736.vercel.app/sitemap.xml
